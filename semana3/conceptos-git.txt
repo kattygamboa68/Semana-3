@@ -1,0 +1,8 @@
+REPOSITORIO:
+Es un espacio de almacenamiento donde se guardan todos los archivos de un proyecto junto con el historial completo de cambios realizados. Puede estar alojado localmente en tu computadora o en servidores remotos como GitHub.
+
+COMMIT:
+Es un "foto" o punto de control que guarda el estado actual de los archivos en el repositorio. Cada commit tiene un identificador único y permite volver a versiones anteriores del proyecto.
+
+PUSH:
+Es el comando que envía los commits guardados localmente hacia un repositorio remoto (como GitHub). Permite compartir los cambios con otros colaboradores y respaldar el trabajo en la nube.
